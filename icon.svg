@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Background gradient -->
+    <radialGradient id="bg" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#2c1a0f"/>
+      <stop offset="100%" stop-color="#0e0b09"/>
+    </radialGradient>
+
+    <!-- Cookie body gradient -->
+    <radialGradient id="cookie" cx="40%" cy="35%" r="62%">
+      <stop offset="0%"   stop-color="#c47b3a"/>
+      <stop offset="40%"  stop-color="#a85e28"/>
+      <stop offset="100%" stop-color="#7a3f10"/>
+    </radialGradient>
+
+    <!-- Cookie edge shadow -->
+    <radialGradient id="cookieEdge" cx="50%" cy="50%" r="50%">
+      <stop offset="72%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.45)"/>
+    </radialGradient>
+
+    <!-- Chip gradient -->
+    <radialGradient id="chip" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#3d2010"/>
+      <stop offset="100%" stop-color="#1a0a04"/>
+    </radialGradient>
+
+    <!-- Gold shine on cookie -->
+    <radialGradient id="shine" cx="38%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="rgba(232,168,76,0.22)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+
+    <!-- Drop shadow filter -->
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+
+    <!-- Chip inner shadow -->
+    <filter id="chipShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- App background: rounded square -->
+  <rect width="512" height="512" rx="112" ry="112" fill="url(#bg)"/>
+
+  <!-- Subtle background texture ring -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="rgba(196,123,58,0.07)" stroke-width="1"/>
+  <circle cx="256" cy="256" r="210" fill="none" stroke="rgba(196,123,58,0.05)" stroke-width="1"/>
+
+  <!-- Cookie main body -->
+  <circle cx="256" cy="252" r="178" fill="url(#cookie)" filter="url(#shadow)"/>
+
+  <!-- Cookie surface texture - light crackle lines -->
+  <path d="M210,148 Q225,162 218,180" fill="none" stroke="rgba(255,200,120,0.12)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M290,155 Q278,170 285,192" fill="none" stroke="rgba(255,200,120,0.1)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M175,230 Q190,218 210,228" fill="none" stroke="rgba(255,200,120,0.1)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M310,290 Q298,305 312,318" fill="none" stroke="rgba(255,200,120,0.09)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M220,330 Q235,318 248,330" fill="none" stroke="rgba(255,200,120,0.1)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Cookie edge darkening -->
+  <circle cx="256" cy="252" r="178" fill="url(#cookieEdge)"/>
+
+  <!-- Shine highlight -->
+  <circle cx="256" cy="252" r="178" fill="url(#shine)"/>
+
+  <!-- Chocolate chips -->
+  <!-- Chip 1 - top left area -->
+  <ellipse cx="198" cy="192" rx="22" ry="17" transform="rotate(-18,198,192)" fill="url(#chip)" filter="url(#chipShadow)"/>
+  <ellipse cx="194" cy="188" rx="7" ry="5" transform="rotate(-18,194,188)" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- Chip 2 - top right -->
+  <ellipse cx="308" cy="182" rx="19" ry="15" transform="rotate(22,308,182)" fill="url(#chip)" filter="url(#chipShadow)"/>
+  <ellipse cx="304" cy="178" rx="6" ry="4.5" transform="rotate(22,304,178)" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- Chip 3 - center left -->
+  <ellipse cx="175" cy="268" rx="21" ry="16" transform="rotate(-8,175,268)" fill="url(#chip)" filter="url(#chipShadow)"/>
+  <ellipse cx="171" cy="264" rx="7" ry="5" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- Chip 4 - center -->
+  <ellipse cx="268" cy="248" rx="23" ry="18" transform="rotate(12,268,248)" fill="url(#chip)" filter="url(#chipShadow)"/>
+  <ellipse cx="263" cy="244" rx="8" ry="5.5" transform="rotate(12,263,244)" fill="rgba(255,255,255,0.07)"/>
+
+  <!-- Chip 5 - right center -->
+  <ellipse cx="330" cy="270" rx="20" ry="15" transform="rotate(25,330,270)" fill="url(#chip)" filter="url(#chipShadow)"/>
+  <ellipse cx="326" cy="266" rx="6.5" ry="4.5" transform="rotate(25,326,266)" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- Chip 6 - bottom left -->
+  <ellipse cx="205" cy="335" rx="19" ry="14" transform="rotate(-22,205,335)" fill="url(#chip)" filter="url(#chipShadow)"/>
+  <ellipse cx="201" cy="331" rx="6" ry="4" transform="rotate(-22,201,331)" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- Chip 7 - bottom center -->
+  <ellipse cx="288" cy="328" rx="21" ry="16" transform="rotate(15,288,328)" fill="url(#chip)" filter="url(#chipShadow)"/>
+  <ellipse cx="284" cy="324" rx="7" ry="5" transform="rotate(15,284,324)" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- Chip 8 - small top center -->
+  <ellipse cx="252" cy="165" rx="16" ry="12" transform="rotate(5,252,165)" fill="url(#chip)" filter="url(#chipShadow)"/>
+  <ellipse cx="248" cy="162" rx="5" ry="3.5" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- Gold accent ring (subtle) -->
+  <circle cx="256" cy="252" r="198" fill="none" stroke="rgba(232,168,76,0.13)" stroke-width="1.5"/>
+
+  <!-- Bottom label text -->
+  <text x="256" y="476" font-family="Georgia, serif" font-size="28" font-style="italic" font-weight="400" fill="#e8a84c" fill-opacity="0.9" text-anchor="middle" letter-spacing="1">galletas</text>
+</svg>
